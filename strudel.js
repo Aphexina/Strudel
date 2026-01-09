@@ -35,7 +35,7 @@ stack(
   note("<d4 f4 a4>")
     .sound("sawtooth")
     .lpf(2000)
-    .gain("0.5 0.3 0.5 0.3 0.5 0.3 0.5 0.3")  // On/off pattern
+    .gain("0.5 0.3 0.5 0.3 0.5 0.3 0.5 0.3")  
     .release(0.15)
     .room(0.6),
    note("d5 ~ f5 ~ a5 ~ f5 ~").sound("square")
