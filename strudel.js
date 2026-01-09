@@ -13,3 +13,17 @@ stack(
     .gain(0.5)
     .release(0.4)
 )
+// Part 2
+stack(
+  s("bd*4").gain(0.8),
+  note("a2*8").sound("sawtooth").lpf(650).gain(0.5),
+  s("hh*16").gain(0.3),
+  s("~ cp ~ cp").gain(0.5),
+    note("a4 c5 e5 a5".fast(4))
+    .sound("square")
+    .lpf(3000)
+    .room(0.8)
+    .delay(0.5)
+    .gain(0.4)
+    .release(0.1)
+)
