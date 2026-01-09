@@ -61,4 +61,26 @@ stack(
   s("hh*16").gain(0.3),
   s("~ cp ~ cp").gain(0.5)
 )
-//
+// Aciddddddddddd baeeee
+stack(
+  s("bd*4").gain(0.8),
+  note("a2 a2 c3 d3 c3 a2 g2 a2".fast(2))
+    .sound("square")
+    .lpf(sine.range(300, 1200).slow(4))  
+    .resonance(15)  
+    .gain(0.55),
+  
+  s("hh*16").gain(0.3),
+  s("~ cp ~ cp").gain(0.4),
+  note("a4 c5 e5 c5").sound("sawtooth")
+    .lpf(2500)
+    .room(0.1)
+    .gain(0.1)
+)
+stack(
+  s("bd*4").gain(0.8),                          
+  note("a2*8").sound("sawtooth").lpf(700).gain(0.5),  
+  s("hh*16").gain(0.3)                          
+)
+
+
