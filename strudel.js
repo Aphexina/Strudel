@@ -27,3 +27,38 @@ stack(
     .gain(0.4)
     .release(0.1)
 )
+//part 3 
+stack(
+  s("bd*4").gain(0.8),
+  note("d2*8").sound("sawtooth").lpf(600).gain(0.5),
+  s("hh*16").gain(0.3),
+  note("<d4 f4 a4>")
+    .sound("sawtooth")
+    .lpf(2000)
+    .gain("0.5 0.3 0.5 0.3 0.5 0.3 0.5 0.3")  // On/off pattern
+    .release(0.15)
+    .room(0.6),
+   note("d5 ~ f5 ~ a5 ~ f5 ~").sound("square")
+    .lpf(3000)
+    .delay(0.6)
+    .gain(0.4)
+)
+// 
+stack(
+  s("bd*4").gain(0.8),
+  note("a1*4").sound("sine")
+    .gain(0.7)
+    .release(0.2),
+  note("a2*8").sound("sawtooth")
+    .lpf(700)
+    .gain(0.5)
+    .release(0.1),
+  note("a3*8").sound("square")
+    .lpf(1200)
+    .hpf(400)
+    .gain(0.3)
+    .release(0.08),
+  s("hh*16").gain(0.3),
+  s("~ cp ~ cp").gain(0.5)
+)
+//
